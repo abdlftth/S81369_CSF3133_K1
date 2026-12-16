@@ -1,0 +1,201 @@
+/* =========================================================
+   Pantai Permai Resort — Fixed & Custom Bootstrap 5 Theme
+   ========================================================= */
+
+/* 1. Root Variables (fixed missing ':' and ';' from starter CSS) */
+:root {
+  --brand: #0E7490;
+  --brand-dark: #0B3C49;
+  --brand-sand: #FDF6E7;
+  --brand-accent: #F2B544;
+
+  /* Bootstrap 5 Variable Overrides */
+  --bs-primary: #0E7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-body-color: #22333B;
+  --bs-body-font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+  --bs-heading-font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* 2. Base Page & Heading Typography */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px;
+}
+
+body {
+  font-family: var(--bs-body-font-family);
+  color: var(--bs-body-color);
+}
+
+h1, h2, .display-4, .section-heading {
+  font-family: var(--bs-heading-font-family);
+  color: var(--brand-dark);
+}
+
+.section-heading {
+  font-weight: 700;
+  margin-bottom: 0.65rem;
+}
+
+.accent-bar {
+  width: 56px;
+  height: 4px;
+  background-color: var(--brand-accent);
+  border-radius: 2px;
+}
+
+/* 3. Brand Utility Helpers */
+.bg-sand {
+  background-color: var(--brand-sand);
+}
+
+.text-primary {
+  color: var(--brand) !important;
+}
+
+.bg-primary {
+  background-color: var(--brand) !important;
+}
+
+.border-primary {
+  border-color: var(--brand) !important;
+  border-width: 2px !important;
+}
+
+/* 4. Navigation Bar (fixed 'text-align: center' from starter CSS) */
+.navbar {
+  background-color: var(--brand);
+}
+
+.navbar-brand {
+  font-family: var(--bs-heading-font-family);
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-align: center;
+  color: #FFFFFF;
+}
+
+.brand-logo {
+  flex-shrink: 0;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 500;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link.active {
+  color: #FFFFFF;
+  border-bottom-color: var(--brand-accent);
+}
+
+/* 5. Custom Branded Accent Button */
+.btn-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: #1B2A30;
+  font-weight: 600;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+  background-color: #E0A230;
+  border-color: #E0A230;
+  color: #1B2A30;
+}
+
+/* 6. Hero Carousel Slides */
+.hero-slide {
+  min-height: 76vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 5rem 1rem;
+}
+
+.hero-slide-1 {
+  background-image: linear-gradient(135deg, #0E7490 0%, #0B3C49 100%);
+}
+
+.hero-slide-2 {
+  background-image: linear-gradient(135deg, #0B3C49 0%, #156A7E 60%, #1E8294 100%);
+}
+
+.hero-slide-3 {
+  background-image: linear-gradient(135deg, #0A4D60 0%, #0E7490 65%, #2B7A78 100%);
+}
+
+.hero-text {
+  color: #FFFFFF;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+/* 7. Room Cards (fixed missing ';' and ':hover' from starter CSS) */
+.card {
+  margin-bottom: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.room-img {
+  height: 185px;
+  background-size: cover;
+  background-position: center;
+}
+
+.room-img-garden {
+  background-image: linear-gradient(145deg, #74B9CD 0%, #0E7490 100%);
+}
+
+.room-img-deluxe {
+  background-image: linear-gradient(135deg, #E2A83E 0%, #4E8A7C 55%, #0E7490 100%);
+}
+
+.room-img-chalet {
+  background-image: linear-gradient(145deg, #A9C7D6 0%, #1A566B 100%);
+}
+
+.badge-accent {
+  background-color: var(--brand-accent);
+  color: #1B2A30;
+  font-weight: 600;
+}
+
+/* 8. FAQ Accordion */
+.accordion-button:not(.collapsed) {
+  background-color: #E6F4F7;
+  color: var(--brand-dark);
+}
+
+.accordion-button:focus {
+  box-shadow: 0 0 0 0.2rem rgba(14, 116, 144, 0.2);
+}
+
+/* 9. Footer (preserved from starter CSS with brand dark background) */
+footer {
+  background-color: var(--brand-dark);
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-link:hover {
+  color: var(--brand-accent);
+}
